@@ -22,7 +22,7 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=wesomitsu&icon=2&color=0)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=wesomitsu&color=7f5af0&style=for-the-badge&label=Profile+views)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
